@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elysium Perfumes - Our Collection</title>
+   <link rel="stylesheet" href="..//style/responsive.css">
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="stylesheet" href="..//style/footer.css">
+    <link rel="stylesheet" href="..//style/header.css">
+</head>
+<body>
+    <!-- HEADER (same as above) -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1><a href="index.html">Elysium Perfumes</a></h1>
+                <p class="tagline">Timeless Fragrances • Earthy Elegance</p>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="collection.html">Our Collection</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="sitemap.html">Site Map</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1>Our Collection</h1>
+        
+        <!-- LOCAL NAVIGATION (in sections with multiple categories) -->
+        <nav class="local-nav">
+            <a href="#mens">Men's</a> |
+            <a href="#womens">Women's</a> |
+            <a href="#unisex">Unisex</a>
+        </nav>
+
+        <!-- ADVANCED TABLE (colspan, rowspan, nested table) -->
+        <h2>Signature Perfumes</h2>
+        <table class="perfume-table">
+            <thead>
+                <tr>
+                    <th colspan="5">Elysium Signature Collection – 2026</th>
+                </tr>
+                <tr>
+                    <th>Category</th>
+                    <th>Perfume Name</th>
+                    <th>Notes</th>
+                    <th>Price (NPR)</th>
+                    <th>Bottle Details</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr id="mens">
+                    <td rowspan="3"><strong>Men's</strong></td>
+                    <td>Oud Majesty</td>
+                    <td>Top: Bergamot • Heart: Oud • Base: Leather</td>
+                    <td>4,999</td>
+                    <td>
+                        <!-- Nested table example -->
+                        <table class="nested">
+                            <tr><td>50ml</td><td>Glass</td></tr>
+                            <tr><td>100ml</td><td>Matte Brown</td></tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Sandalwood King</td>
+                    <td>Top: Citrus • Heart: Sandalwood • Base: Amber</td>
+                    <td>3,999</td>
+                    <td>Beige Ceramic</td>
+                </tr>
+                <tr>
+                    <td>Leather Horizon</td>
+                    <td>Top: Cardamom • Heart: Leather • Base: Patchouli</td>
+                    <td>5,499</td>
+                    <td>Dark Brown Matte</td>
+                </tr>
+                
+                <tr id="womens">
+                    <td rowspan="2"><strong>Women's</strong></td>
+                    <td>Beige Blossom</td>
+                    <td>Top: Rose • Heart: Jasmine • Base: Vanilla</td>
+                    <td>4,299</td>
+                    <td>Soft Beige Glass</td>
+                </tr>
+                <tr>
+                    <td>Golden Oud Rose</td>
+                    <td>Top: Saffron • Heart: Rose • Base: Oud</td>
+                    <td>5,999</td>
+                    <td>Gold-accented</td>
+                </tr>
+                
+                <tr id="unisex">
+                    <td rowspan="3"><strong>Unisex</strong></td>
+                    <td>Himalayan Mist</td>
+                    <td>Top: Pine • Heart: Cedar • Base: Musk</td>
+                    <td>3,799</td>
+                    <td>Matte Earth Tone</td>
+                </tr>
+                <tr>
+                    <td>Earth &amp; Smoke</td>
+                    <td>Top: Incense • Heart: Vetiver • Base: Tobacco</td>
+                    <td>4,799</td>
+                    <td>Brown Glass</td>
+                </tr>
+                <tr>
+                    <td>Beige Whisper</td>
+                    <td>Top: Neroli • Heart: Ylang • Base: Tonka</td>
+                    <td>4,199</td>
+                    <td>Light Beige</td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+
+    <!-- Secondary nav + FOOTER (same as index.html) -->
+    <div class="secondary-nav container"> ... (copy from index.html) </div>
+    <footer> ... (copy from index.html) </footer>
+
+   <script src="../script.js"></script>
+</body>
+</html>

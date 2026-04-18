@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elysium Perfumes - Home</title>
+    <link rel="stylesheet" href="..//style/responsive.css">
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="stylesheet" href="..//style/footer.css">
+    <link rel="stylesheet" href="..//style/header.css">
+    
+</head>
+<body>
+    
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1><a href="index.html">Elysium Perfumes</a></h1>
+                <p class="tagline">Timeless Fragrances • Earthy Elegance</p>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="collection.html">Our Collection</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="sitemap.html">Site Map</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO BANNER WITH IMAGE SLIDER (requirement #6) -->
+        <section class="hero-slider">
+            <div class="slider-container">
+                <!-- Slide 1 -->
+                <div class="slide active" style="background-image: url('../img/h1.jpg');">
+                    <div class="overlay">
+                        <h2>Discover Elysium</h2>
+                        <p>Premium perfumes in warm brown &amp; beige tones</p>
+                        <a href="collection.html" class="btn">Shop Now</a>
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="slide" style="background-image: url('../img/h2.jpg');">
+                    <div class="overlay">
+                        <h2>Signature Oud Collection</h2>
+                        <p>Earthy sophistication in every drop</p>
+                        <a href="collection.html" class="btn">Explore</a>
+                    </div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="slide" style="background-image: url('../img/h3.jpg');">
+                    <div class="overlay">
+                        <h2>Beige Bloom Series</h2>
+                        <p>Soft elegance meets luxurious depth</p>
+                        <a href="collection.html" class="btn">Discover</a>
+                    </div>
+                </div>
+                <!-- Slide 4 -->
+                <div class="slide" style="background-image: url('../img/h4.jpg');">
+                    <div class="overlay">
+                        <h2>Handcrafted in Nepal</h2>
+                        <p>Premium scents inspired by Himalayan nature</p>
+                        <a href="about.html" class="btn">Our Story</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Slider Controls -->
+            <button class="prev" onclick="prevSlide()">❮</button>
+            <button class="next" onclick="nextSlide()">❯</button>
+            
+            <!-- Dots -->
+            <div class="dots">
+                <span class="dot active" onclick="currentSlide(0)"></span>
+                <span class="dot" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+            </div>
+        </section>
+
+        <!-- WELCOME SECTION -->
+        <section class="welcome container">
+            <h2>Welcome to Elysium Perfumes</h2>
+            <p>We craft premium fragrances that celebrate the rich warmth of brown and the soft sophistication of beige. Every bottle is a masterpiece of nature-inspired luxury, designed for those who appreciate timeless elegance.</p>
+            <div class="features">
+                <div class="feature">
+                    <h3>100% Original</h3>
+                    <p>Hand-blended in small batches</p>
+                </div>
+                <div class="feature">
+                    <h3>Sustainable</h3>
+                    <p>Eco-friendly ingredients from Nepal</p>
+                </div>
+                <div class="feature">
+                    <h3>Long-lasting</h3>
+                    <p>24-hour fragrance longevity</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUICK LINKS / TEASER -->
+        <section class="teaser container">
+            <h2>Explore Our World</h2>
+            <div class="grid-3">
+                <a href="collection.html" class="card">
+                    <img src="../img/e1.jpg" alt="Our Collection of premium perfumes">
+                    <h3>Our Collection</h3>
+                </a>
+                <a href="gallery.html" class="card">
+                    <img src="../img/c1.jpg" alt="Perfume Gallery">
+                    <h3>Gallery</h3>
+                </a>
+                <a href="contact.html" class="card">
+                    <img src="../img/g1.jpg" alt="Get in touch">
+                    <h3>Contact Us</h3>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- SECONDARY TEXT-ONLY NAVIGATION (requirement) -->
+    <div class="secondary-nav container">
+        <p>Quick Navigation: 
+            <a href="index.html">Home</a> • 
+            <a href="about.html">About Us</a> • 
+            <a href="collection.html">Our Collection</a> • 
+            <a href="gallery.html">Gallery</a> • 
+            <a href="sitemap.html">Site Map</a> • 
+            <a href="contact.html">Contact</a>
+        </p>
+    </div>
+
+    <!-- FOOTER (identical on ALL pages) -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>Elysium Perfumes</h3>
+                    <p>Premium fragrances in warm brown &amp; beige tones</p>
+                </div>
+                <div>
+                    <h4>Address</h4>
+                    <p>123 Scent Avenue<br>Kathmandu, Bagmati Province, Nepal</p>
+                    <p>Phone: +977 980-1234567</p>
+                    <p><a href="mailto:info@elysiumperfumes.com">info@elysiumperfumes.com</a></p>
+                </div>
+                <div>
+                    <h4>Follow Our Journey</h4>
+                    <a href="https://www.fragrantica.com" target="_blank" class="external">Fragrantica (new window)</a><br>
+                    <a href="https://www.perfume.com" target="_blank">Perfume.com</a>
+                </div>
+                <div>
+                    <p>&copy; 2026 Elysium Perfumes. All Rights Reserved.<br>
+                    Original content • Built for IT Assessment 2026</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

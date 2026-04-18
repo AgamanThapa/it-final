@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Supermercado+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans+Narrow:wght@400;700&family=Supermercado+One&display=swap');
+
+body {
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #E7ECEF;
+    font-family: 'Supermercado', sans-serif;
+    font-weight: 200;
+}
+
+main {
+    margin: 0;
+    padding: 0;
+}
+
+@media (max-width : 1320px) {
+    body {
+        max-width: 100%;
+        padding: 0 18px;
+    }
+}
+
+@media (max-width : 960px) {
+    body {
+        max-width: 100%;
+        padding: 0 12px;
+    }
+}
+
+@media (max-width : 480px) {
+    body {
+        padding: 0 8px;
+        padding: 0 8px;
+    }
+}
